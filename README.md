@@ -26,7 +26,8 @@ Counter-App/
 
 ## 📸 Preview
 
-<img width="600" alt="Counter App Preview" src="https://via.placeholder.com/600x300?text=Counter+App">
+<img width="600" <img width="1918" height="1078" alt="image" src="https://github.com/user-attachments/assets/2f168e80-0dcf-4ec7-8854-067194a4706f" />
+
 
 > Replace the image above with a screenshot of your project.
 
