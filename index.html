@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <style>
+            body {
+                text-align: center;
+                margin-top: 100px;
+            }
+
+            h1 {
+                font-size: 36px;
+            }
+
+            h2 {
+                font-size: 48px;
+                margin: 20px 0;
+            }
+
+            button {
+                font-size: 24px;
+                padding: 10px 20px;
+                margin: 5px;
+                border-radius: 60px;
+                cursor: pointer;
+                background-color: #4CAF50;
+                color: white;
+            }
+            button:hover{
+                background-color: rgb(24, 127, 192);
+                color:black;
+            }
+            
+        </style>
+        
+        <h1>Counter App</h1>
+        <h2 id="counter">0</h2>
+        <button onclick="increment()">Adding +1</button>
+        <button onclick="decrement()">Subtract -1</button>
+        <button onclick="reset()">Reset</button>
+
+        <script>
+            let count = 0;
+
+            function increment() {
+                count++;
+                document.getElementById("counter").innerText = count;
+            }
+
+            function decrement() {
+                count--;
+                document.getElementById("counter").innerText = count;
+            }
+
+            function reset() {
+                count = 0;
+                document.getElementById("counter").innerText = count;
+            }
+        </script>
+    </body>
+</html>
